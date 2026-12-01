@@ -1,8 +1,8 @@
-#  Write a program to create a class and object in 
-# Python
-class myclass:
-    name_class = 'this is my class'
-    
-c = myclass()
+''' 31. Write a program to create a class and object in Python '''
 
-print(c.name_class)
+class Student:
+    def display(self):
+        print("My name is bhargav")
+
+s1 = Student()
+s1.display()    
